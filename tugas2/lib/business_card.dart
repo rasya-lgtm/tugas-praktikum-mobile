@@ -12,14 +12,11 @@ class BusinessCard extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              CircleAvatar(
-                backgroundImage: AssetImage('assets/images/rifa.jpeg'),
-                radius: 70.0,
-              ),
+              CircleAvatar(backgroundImage: NetworkImage(''), radius: 70.0),
               SizedBox(height: 50),
 
-              Text("Muhammad Rifa Maulana Aziz"),
-              Text("Software Engineer | Informatics Engineer Student"),
+              Text("Mochamad Rasya Arkana"),
+              Text("Informatics Engineer Student"),
               Container(
                 margin: EdgeInsets.fromLTRB(20, 0, 20, 0),
                 child: Column(
@@ -27,31 +24,31 @@ class BusinessCard extends StatelessWidget {
                     Card(
                       child: ListTile(
                         leading: Icon(Icons.call),
-                        title: Text("+62 895 3261 43968"),
+                        title: Text("+62 812 345 6789"),
                       ),
                     ),
                     Card(
                       child: ListTile(
                         leading: Icon(Icons.email),
-                        title: Text("rifamaulana243@gmail.com"),
+                        title: Text("mrasyaarkana@gmail.com"),
                       ),
                     ),
                     Card(
                       child: ListTile(
                         leading: FaIcon(FontAwesomeIcons.instagram),
-                        title: Text("instagram.com/ivaraz_"),
+                        title: Text("instagram.com/mochrasyaarkana_"),
                       ),
                     ),
                     Card(
                       child: ListTile(
                         leading: FaIcon(FontAwesomeIcons.github),
-                        title: Text("github.com/ivaraz"),
+                        title: Text("github.com/rasya-lgtm"),
                       ),
                     ),
                     Card(
                       child: ListTile(
                         leading: FaIcon(FontAwesomeIcons.linkedin),
-                        title: Text("linkedin.com/rifaaziz23"),
+                        title: Text("linkedin.com/rasya_arkana222"),
                       ),
                     ),
                   ],
